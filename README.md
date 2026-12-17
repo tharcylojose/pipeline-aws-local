@@ -1,5 +1,8 @@
 # ☁️ Pipeline de Tratamento de Dados Cloud — AWS S3 + DynamoDB via LocalStack
 
+[![CI Pipeline](https://github.com/tharcylojose/pipeline-aws-local/actions/workflows/ci.yml/badge.svg)](https://github.com/tharcylojose/pipeline-aws-local/actions/workflows/ci.yml)
+[![Portfólio Live](https://img.shields.io/badge/Terminal_Vivo_%26_SQL_Wasm-tharcylojose.github.io-06B6D4)](https://tharcylojose.github.io/#execucao)
+
 Pipeline **ETL** em **Python** e **Pandas** simulando uma arquitetura serverless de nuvem nos padrões da **AWS**, rodando 100% em container **Docker** via **LocalStack** e integrado com o SDK oficial **Boto3**.
 
 ---
